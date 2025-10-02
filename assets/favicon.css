@@ -1,0 +1,15 @@
+/* Simple CSS favicon fallback */
+.favicon-fallback {
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(45deg, #4f46e5, #06b6d4);
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Add to index.php head if favicon.ico not available */
